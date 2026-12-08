@@ -1,0 +1,249 @@
+{
+  "title": "Gestione pratiche dello sportello",
+  "description": "Elenco delle richieste dei cittadini con stato di lavorazione e prossima scadenza.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche dello sportello",
+      "description": "Richieste in corso, ordinate per scadenza e fase di lavorazione.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "8"
+        },
+        {
+          "label": "In valutazione",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di integrazione",
+          "value": "2"
+        },
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Lumo Vela",
+          "Certificato di residenza",
+          "In valutazione",
+          "18/06/2026"
+        ],
+        [
+          "SP-26042",
+          "Nubi Riva",
+          "Occupazione temporanea",
+          "In attesa di integrazione",
+          "19/06/2026"
+        ],
+        [
+          "SP-26043",
+          "Timo Lume",
+          "Iscrizione al servizio verde",
+          "Ricevuta",
+          "20/06/2026"
+        ],
+        [
+          "SP-26044",
+          "Vela Neri",
+          "Attestazione di domicilio",
+          "In valutazione",
+          "21/06/2026"
+        ],
+        [
+          "SP-26045",
+          "Rugiada Lumo",
+          "Accesso agli atti",
+          "In lavorazione",
+          "22/06/2026"
+        ],
+        [
+          "SP-26046",
+          "Nubi Timo",
+          "Permesso di sosta breve",
+          "In attesa di integrazione",
+          "23/06/2026"
+        ],
+        [
+          "SP-26047",
+          "Riva Vela",
+          "Certificato di residenza",
+          "In lavorazione",
+          "24/06/2026"
+        ],
+        [
+          "SP-26048",
+          "Lume Nubi",
+          "Iscrizione al servizio verde",
+          "Ricevuta",
+          "25/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "in-attesa",
+      "title": "Richieste da integrare",
+      "description": "Pratiche che attendono informazioni aggiuntive prima di proseguire.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Da verificare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Integrazione richiesta",
+        "Data richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-26042",
+          "Occupazione temporanea",
+          "Precisare il periodo richiesto",
+          "12/06/2026",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-26046",
+          "Permesso di sosta breve",
+          "Confermare la targa inventata del mezzo",
+          "13/06/2026",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-26049",
+          "Accesso agli atti",
+          "Indicare l'intervallo documentale",
+          "14/06/2026",
+          "Da verificare"
+        ],
+        [
+          "SP-26050",
+          "Attestazione di domicilio",
+          "Chiarire il motivo della richiesta",
+          "14/06/2026",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-26051",
+          "Iscrizione al servizio verde",
+          "Selezionare la fascia oraria",
+          "15/06/2026",
+          "Da verificare"
+        ],
+        [
+          "SP-26052",
+          "Certificato di residenza",
+          "Confermare l'indirizzo inventato",
+          "15/06/2026",
+          "In attesa di integrazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Integrazione richiesta",
+        "Data richiesta",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze delle pratiche",
+      "description": "Prossime date entro cui completare la lavorazione o comunicare un esito.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Scadenza",
+        "Servizio richiesto",
+        "Responsabile ufficio",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "18/06/2026",
+          "Certificato di residenza",
+          "Sportello Lumo",
+          "Alta"
+        ],
+        [
+          "SP-26042",
+          "19/06/2026",
+          "Occupazione temporanea",
+          "Sportello Vela",
+          "Alta"
+        ],
+        [
+          "SP-26043",
+          "20/06/2026",
+          "Iscrizione al servizio verde",
+          "Sportello Nubi",
+          "Media"
+        ],
+        [
+          "SP-26044",
+          "21/06/2026",
+          "Attestazione di domicilio",
+          "Sportello Lumo",
+          "Media"
+        ],
+        [
+          "SP-26045",
+          "22/06/2026",
+          "Accesso agli atti",
+          "Sportello Riva",
+          "Media"
+        ],
+        [
+          "SP-26046",
+          "23/06/2026",
+          "Permesso di sosta breve",
+          "Sportello Vela",
+          "Bassa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Scadenza",
+        "Servizio richiesto",
+        "Responsabile ufficio",
+        "Priorità"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
